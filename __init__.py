@@ -9,5 +9,5 @@ database_handler.load()
 save_path = os.path.dirname(__file__)
 
 for _file in os.listdir(save_path):
-    if _file.startswith("profile"):
+    if _file.startswith("profile") and _file.endswith((".pet", ".nofil")):
         profile_handler.load_from_file(os.path.join(save_path, Path(f"./{_file}")))
